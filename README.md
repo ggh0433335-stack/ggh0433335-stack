@@ -11,7 +11,7 @@ Here, I share academic projects and practical experiments that reflect what I'm 
 
 ### [Open-Source Community Analytics](https://github.com/ggh0433335-stack/github-community-analytics)
 
-**Python · SQL · SQLite · pandas · Plotly**
+**Python · SQL · SQLite · Pandas · Plotly**
 
 A collaborative project analyzing the health and sustainability of the **pandas** and **scikit-learn** open-source communities using CHAOSS metrics. We explored pull-request activity, contributor dynamics, and bus-factor risk, with results presented through interactive visualizations.
 
